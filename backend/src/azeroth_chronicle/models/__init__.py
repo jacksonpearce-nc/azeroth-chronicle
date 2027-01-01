@@ -1,0 +1,1 @@
+from azeroth_chronicle.models.character import Character

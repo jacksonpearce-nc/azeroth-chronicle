@@ -1,0 +1,9 @@
+fastapi[standard]
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+
+[dev]
+pytest
+httpx
+ruff

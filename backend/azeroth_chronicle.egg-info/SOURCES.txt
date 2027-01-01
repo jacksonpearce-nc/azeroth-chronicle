@@ -1,0 +1,6 @@
+pyproject.toml
+azeroth_chronicle.egg-info/PKG-INFO
+azeroth_chronicle.egg-info/SOURCES.txt
+azeroth_chronicle.egg-info/dependency_links.txt
+azeroth_chronicle.egg-info/requires.txt
+azeroth_chronicle.egg-info/top_level.txt
